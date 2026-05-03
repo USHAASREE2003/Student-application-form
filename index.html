@@ -1,0 +1,45 @@
+<P >NAME: <INPUT id = "name"></P>
+<p >AGE: <INPUT id="age"></P>
+<p >GENDER: <INPUT id = "gender"></P>
+<p >COURSE: <INPUT id="course"></P>
+<P >E-MAIL <INPUT id="email"></P>
+
+
+<button onclick="fill()">SUBMIT</button>
+<BR>
+  <H1></H1>
+  <H1></H1>
+
+
+<TABLE border="1" id="tab">
+  <TR>
+    <TH>NAME</TH>
+    <TH>AGE</TH>
+    <TH>GENDER</TH>
+    <TH>COURSE</TH>
+    <TH>EMAIL</TH>
+  </TR>
+
+</TABLE>
+
+<SCRIPT>
+  var nam = document.getElementById("name")
+  var age =document.getElementById("age")
+  var gender = document.getElementById("gender")
+  var course = document.getElementById("course")
+  var email = document.getElementById("email")
+
+  var table = document.getElementById("tab")
+
+
+  function fill(){
+    var element = document.createElement("tr")
+    element.innerHTML = `<td>${nam.value}</td>
+                        <td> ${age.value}</td>
+                        <td> ${gender.value}</td>
+                        <td>${course.value}</td>
+                        <td> ${email.value}</td>`;
+    table.append(element);
+  }
+
+</SCRIPT>
